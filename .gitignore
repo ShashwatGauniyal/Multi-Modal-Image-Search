@@ -1,0 +1,12 @@
+*.idea
+model
+photos
+venv
+__pycache__
+/.env
+*env
+images/
+static/
+.env
+images
+chroma_data/
